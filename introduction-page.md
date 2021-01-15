@@ -1,3 +1,4 @@
+
 # engneering exploration
 ## project management
 ### need statement
@@ -9,3 +10,5 @@
 |4|d|014|
 |5|e|015|
 
+
+![robot](https://images-na.ssl-images-amazon.com/images/I/61Fl7JbX%2BPL._AC_SY741_.jpg)
